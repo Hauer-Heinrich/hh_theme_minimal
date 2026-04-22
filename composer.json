@@ -1,0 +1,49 @@
+{
+    "name": "hauerheinrich/hh-theme-minimal",
+    "type": "typo3-cms-extension",
+    "description": "Hauer-Heinrich - Minimal frontend theme for testing extensions.",
+    "homepage": "https://www.hauer-heinrich.de",
+    "authors": [
+        {
+            "name": "Christian Hackl",
+            "homepage": "http://www.hauer-heinrich.de",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/Hauer-Heinrich/hh_theme_minimal/issues",
+        "source": "https://github.com/Hauer-Heinrich/hh_theme_minimal",
+        "docs": "https://github.com/Hauer-Heinrich/hh_theme_minimal/blob/master/README.md"
+    },
+    "license": ["GPL-2.0-or-later"],
+    "keywords": [
+        "TYPO3 CMS",
+        "extension",
+        "hauer-heinrich"
+    ],
+    "funding": [
+        {
+            "type": "paypal",
+            "url": "https://www.paypal.com/paypalme/hauerheinrich"
+        }
+    ],
+    "require": {
+        "typo3/cms-core": "^13.4.0 || ^14.3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "HauerHeinrich\\HhThemeMinimal\\": "Classes/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "cms-package-dir": "{$vendor-dir}/typo3/cms",
+            "web-dir": ".Build/Web",
+            "extension-key": "hh_theme_minimal",
+            "version": "1.0.0",
+            "Package": {
+                "providesPackages": {}
+            }
+        }
+    }
+}
